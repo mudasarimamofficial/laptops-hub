@@ -129,7 +129,7 @@ Blocks transfer = must be done before Supabase/GitHub transfer. Blocks ordering 
    until the migration is verified.
 6. **Content:** the 5 hidden pages (`why-laptops-hub`, `how-to-choose`, `condition-guide`, `comparison-guide`, `order-inquiries`); reply to the real inquiry. Optional: a DMARC record (`p=none` first).
 7. **Resend account and Search Console owner:** confirm (doc 29 §D).
-8. **Transfers:** COMPLETE. Supabase project is in the client org (doc 30 section A); GitHub repository is in the client account (doc 30 section B). The only remaining owner action is merging PR #140.
+8. **Transfers:** COMPLETE. Supabase project is in the client org (doc 30 section A); GitHub repository is in the client account (doc 30 section B). PR #140 was merged on 2026-12-05 (merge commit `543d7f0`); no further owner action is needed for the transfer.
 9. **Vercel:** keep until at least 2026-12-14 and the doc 27 §5 conditions.
 
 ## 3. Rollback (unchanged)

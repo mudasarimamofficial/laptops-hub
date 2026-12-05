@@ -19,7 +19,7 @@
 | Keepalive | PASS | Counter 1,090 at 2026-12-05 14:50 UTC, advancing via Hostinger cron |
 | Notification processing | PASS | Hostinger cron every 10 minutes; outbox 2 accepted, 0 pending/failed |
 | Recovery package | PASS | Full archive, complete media archive, daily archive and restore drill evidence assembled |
-| Documentation PR #140 | OWNER ACTION | Open, mergeable, CI green; developer account has write access only, not admin |
+| Documentation PR #140 | PASS | Merged 2026-12-05T15:17:47Z, merge commit `543d7f0`, CI green |
 
 ---
 
@@ -265,7 +265,7 @@ These are the only actions that cannot be performed by the developer account.
 | 4 | Confirm Supabase organization owner role in the dashboard | Required |
 | 5 | Confirm Resend account ownership and that `send.laptopshub.pk` is in the client account | Required |
 | 6 | Sign in to `/admin` with the client owner account | Required |
-| 7 | Merge PR #140 (developer is not an admin and cannot merge) | Required |
+| 7 | PR #140 merge - completed by the developer on 2026-12-05 (merge commit `543d7f0`) | Done |
 | 8 | Verify Search Console access | Optional |
 | 9 | Set up independent uptime monitoring | Optional |
 | 10 | Remove developer access after stabilization | Optional |
